@@ -1,0 +1,49 @@
+{
+  "title": "Attar Noor — Alcohol-Free Attar, Perfume & Oud in Dhaka",
+  "description": "Hand-blended alcohol-free attar, eau de parfum, oud and bakhoor from Old Dhaka. Use the scent finder, build your bag and confirm on WhatsApp with cash on delivery across Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19855360/pexels-photo-19855360.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Attar Noor — Wear a memory",
+    "description": "Alcohol-free attar, oud, bakhoor and perfume, blended by hand in Old Dhaka. Scent finder, gift sets and WhatsApp ordering.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "PerfumeStore",
+    "name": "Attar Noor",
+    "description": "Alcohol-free attar, oud, bakhoor and perfume, hand-blended in Old Dhaka since 2016.",
+    "image": "https://images.pexels.com/photos/19855360/pexels-photo-19855360.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "url": "https://attarnoor.com/",
+    "telephone": "+8801817807594",
+    "priceRange": "৳360–৳8500",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "Cash on Delivery",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 14, Chawkbazar Attar Lane",
+      "addressLocality": "Old Dhaka",
+      "postalCode": "1211",
+      "addressCountry": "BD"
+    },
+    "openingHours": "Sa-Th 10:00-21:00",
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#081A15\">"
+  ]
+}

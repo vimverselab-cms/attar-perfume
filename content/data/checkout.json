@@ -1,0 +1,388 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Cash on delivery · Inside Dhaka",
+  "text2": "৳70",
+  "text3": "Hand-blended in Old Dhaka",
+  "text4": "আতর নূর",
+  "text5": "WhatsApp",
+  "text6": "+880 1817 807594",
+  "image1": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "text7": "Attar Noor",
+  "text8": "আতর · পারফিউম · উদ",
+  "link2": {
+    "text": "Attar",
+    "href": "/?category=Attar#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Perfume",
+    "href": "/?category=Perfume#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Oud",
+    "href": "/?category=Oud#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Bakhoor",
+    "href": "/?category=Bakhoor#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Gift Sets",
+    "href": "/?category=Gift+Set#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Scent Finder",
+    "href": "/#finder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text9": "0",
+  "image2": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text10": "Attar Noor",
+  "text11": "আতর · পারফিউম · উদ",
+  "text12": "01",
+  "text13": "Attar",
+  "text14": "02",
+  "text15": "Perfume",
+  "text16": "03",
+  "text17": "Oud",
+  "text18": "04",
+  "text19": "Bakhoor",
+  "text20": "05",
+  "text21": "Gift Sets",
+  "text22": "06",
+  "text23": "Scent Finder",
+  "link8": {
+    "text": "Continue shopping",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Delivery & returns",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "+880 1817 807594",
+  "text25": "Almost yours",
+  "text26": "Checkout",
+  "text27": "01 Bag",
+  "text28": "02 Details",
+  "text29": "03 WhatsApp",
+  "text30": "Nothing to confirm yet",
+  "text31": "Your bag is empty. Choose a scent — or let the scent finder pick three for you — then come back here.",
+  "link10": {
+    "text": "Browse the collection",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Scent finder",
+    "href": "/#finder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "01",
+  "text33": "Your details",
+  "text34": "So the delivery rider knows who to call.",
+  "text35": "Full name",
+  "text36": "Phone (WhatsApp preferred)",
+  "text37": "Full address",
+  "text38": "Area / thana",
+  "text39": "District",
+  "text40": "Choose a district",
+  "text41": "Save my details on this device for next time",
+  "text42": "Clear saved details",
+  "text43": "02",
+  "text44": "Delivery",
+  "text45": "Choose where the bottle is going.",
+  "text46": "Inside Dhaka",
+  "text47": "৳70",
+  "text48": "Usually next day · 24–48 hours",
+  "text49": "Outside Dhaka",
+  "text50": "৳150",
+  "text51": "2–4 working days · courier",
+  "text52": "Order note",
+  "text53": "(optional)",
+  "text54": "03",
+  "text55": "Payment",
+  "text56": "No card needed. Nothing is charged now.",
+  "text57": "Cash on delivery",
+  "text58": "Pay the rider when the bottle reaches you. We will confirm stock and the final total on WhatsApp before dispatch.",
+  "text59": "Confirm Order on WhatsApp",
+  "text60": "You will review the message in WhatsApp before sending. By continuing you agree to our",
+  "link12": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text61": "and",
+  "link13": {
+    "text": "refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text62": "Your bag",
+  "text63": "0 items",
+  "text64": "Subtotal",
+  "text65": "৳0",
+  "text66": "Delivery",
+  "text67": "(Inside Dhaka)",
+  "text68": "৳0",
+  "text69": "Total",
+  "text70": "৳0",
+  "text71": "Gift wrapping is included in the item price. All prices in BDT.",
+  "link14": {
+    "text": "Edit bag in shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text72": "Cash on delivery · confirmed manually on WhatsApp",
+  "text73": "Order sent to WhatsApp",
+  "text74": "We have your order.",
+  "text75": "Your message is open in WhatsApp — press send and the house will reply to confirm stock, delivery and the final total. Nothing has been charged.",
+  "text76": "AN-000000",
+  "text77": "Name",
+  "text78": "Phone",
+  "text79": "Delivery",
+  "text80": "Total",
+  "link15": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link16": {
+    "text": "Keep shopping",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text81": "Saved your delivery details for next time.",
+  "text82": "Questions?",
+  "link17": {
+    "text": "Delivery & returns",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text83": "Get offers on WhatsApp",
+  "text84": "Two or three messages a month. New blends, Eid sets, nothing else.",
+  "link18": {
+    "text": "Join the list",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text85": "1",
+  "text86": "Choose your scent",
+  "text87": "Browse or use the scent finder.",
+  "text88": "2",
+  "text89": "Add to your bag",
+  "text90": "Pick a size and gift wrap.",
+  "text91": "3",
+  "text92": "Confirm on WhatsApp",
+  "text93": "We reply, then dispatch. Cash on delivery.",
+  "image3": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "text94": "Attar Noor",
+  "text95": "আতর · পারফিউম · উদ",
+  "text96": "Alcohol-free attar, oud, bakhoor and perfume, blended by hand in Old Dhaka. A small house, a long memory.",
+  "text97": "Shop",
+  "link19": {
+    "text": "Attar",
+    "href": "/?category=Attar#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Eau de parfum",
+    "href": "/?category=Perfume#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Oud & dehn",
+    "href": "/?category=Oud#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Bakhoor",
+    "href": "/?category=Bakhoor#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Gift sets",
+    "href": "/?category=Gift+Set#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Scent finder",
+    "href": "/#finder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Help",
+  "link25": {
+    "text": "How to order",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Delivery charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "How to apply attar",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Returns & refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text99": "Contact",
+  "text100": "+880 1817 807594",
+  "text101": "+880 1817 807594",
+  "link31": {
+    "text": "hello@attarnoor.com",
+    "href": "mailto:hello@attarnoor.com",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text102": "Shop 14, Chawkbazar Attar Lane, Old Dhaka 1211",
+  "text103": "Sat–Thu · 10:00–21:00 · Friday after Jummah",
+  "text104": "2026",
+  "text105": "Attar Noor",
+  "text106": ". All rights reserved.",
+  "link32": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text107": "bKash",
+  "text108": "Nagad",
+  "text109": "Rocket",
+  "text110": "Cash on delivery",
+  "link36": {
+    "text": "Back to top",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

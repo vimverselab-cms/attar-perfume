@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Favicon">
+  <rect width="64" height="64" rx="14" fill="#0E2A23"/>
+  <path d="M32 9l5.8 8.7 10-2.4-.9 10.6 10.6-.9-2.4 10L64 33l-8.9 5.8 2.4 10-10.6-.9.9 10.6-10-2.4L32 64l-5.8-8.9-10 2.4.9-10.6-10.6.9 2.4-10L0 33l8.9-5.8-2.4-10 10.6.9-.9-10.6 10 2.4L32 9z" transform="translate(4 0) scale(.88)" fill="none" stroke="#C9A35B" stroke-width="1.6" opacity=".85"/>
+  <path d="M32 21c-4.4 5.8-6.6 9.6-6.6 13.2a6.6 6.6 0 1013.2 0C38.6 30.6 36.4 26.8 32 21z" fill="#C9A35B"/>
+</svg>

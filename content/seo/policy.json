@@ -1,0 +1,37 @@
+{
+  "title": "Policies — Privacy, Terms, Refunds & Delivery | Attar Noor",
+  "description": "Attar Noor policies: how we use your details, the terms of a WhatsApp order, refunds on sealed bottles, and delivery charges inside and outside Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19855360/pexels-photo-19855360.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Attar Noor",
+    "description": "Privacy, terms, refunds and delivery for orders placed with Attar Noor, Old Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Attar Noor",
+    "description": "Privacy, terms, refund and delivery policies for Attar Noor, a perfume house in Old Dhaka.",
+    "url": "https://attarnoor.com/policy.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Attar Noor",
+      "url": "https://attarnoor.com/"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#081A15\">"
+  ]
+}

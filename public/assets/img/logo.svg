@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Attar Noor monogram">
+  <defs>
+    <linearGradient id="brass" x1="12" y1="4" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EBD6A4"/>
+      <stop offset=".5" stop-color="#C9A35B"/>
+      <stop offset="1" stop-color="#9C7736"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3l6.9 10.4L50.7 8.3l-1.1 12.6 12.6-1.1-5.1 11.8L64 32l-6.9 10.4 5.1 11.8-12.6-1.1 1.1 12.6-11.8-5.1L32 67.5l-6.9-6.9-11.8 5.1 1.1-12.6-12.6 1.1 5.1-11.8L0 32l6.9-10.4L1.8 9.8l12.6 1.1L13.3 8.3l11.8 5.1L32 3z" transform="translate(0 -3.5) scale(.94) translate(2 3)" stroke="url(#brass)" stroke-width="1.2" opacity=".9"/>
+  <path d="M32 17.5c-5.6 7.4-8.4 12.3-8.4 16.9A8.4 8.4 0 0032 42.8a8.4 8.4 0 008.4-8.4c0-4.6-2.8-9.5-8.4-16.9z" stroke="url(#brass)" stroke-width="1.4" fill="rgba(201,163,91,.12)"/>
+  <path d="M32 26.5c-3 4.2-4.6 6.9-4.6 9a4.6 4.6 0 009.2 0c0-2.1-1.6-4.8-4.6-9z" fill="url(#brass)" opacity=".7"/>
+  <path d="M32 47v8M26 51.5h12" stroke="url(#brass)" stroke-width="1" opacity=".55"/>
+</svg>
